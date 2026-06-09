@@ -1,16 +1,15 @@
-// export default function Page() {
-//     return <div>Page 1</div> 
-// }
+import Link from "next/link";
 
-import MeuNome from "@/app/components/MeuNome";
-import Hobbies from "@/app/components/Hobbies";
 const Page = () => {
   return (
-    <>
-      <MeuNome name="Artanniel Fortes" age={42} birthDate={new Date(1984, 1, 6)} />
-      <Hobbies />
-    </>
-  )
+    <ul>
+      <li>
+        <Link className="underline" href="/nivel-0/artanniel">
+          Artanniel
+        </Link>
+      </li>
+    </ul>
+  );
 }
 
-export default Page
+export default Page;

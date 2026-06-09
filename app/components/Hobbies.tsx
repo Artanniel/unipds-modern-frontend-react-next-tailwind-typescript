@@ -1,17 +1,17 @@
-import { FC } from "react";
-
-const hobbies = ["Praia", "Familia", "Esporte"];
-const Hobbies = () => {
+const hobbies = ["Motociclismo", "Fotografia", "Esportes"];
+export const Hobbies = () => {
+    const [hobbyPreferido, ...outrosHobbies] = hobbies;
+    const novosHobbies = ["Festas", "Baladas"];
+    const meusHobbies = [...outrosHobbies, ...novosHobbies];
     return (
-        <div>
-            <p>Estes são os meus hobbies!</p>
+        <>
+            <p>Estes são os meus hobbies:</p>
             <ul className="list-disc pl-10">
-                <li>Praia</li>
-                <li>Familia</li>
-                <li>Esporte</li>
+                <li className="font-bold">{hobbyPreferido}</li>
+                {meusHobbies.map((meuHobby, i) => (
+                    <li key={`hobby-${i}`}>{meuHobby}</li>
+                ))}
             </ul>
-        </div>
-    )
-}
-
-export default Hobbies
+        </>
+    );
+};

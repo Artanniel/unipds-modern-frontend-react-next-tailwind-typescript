@@ -1,7 +1,7 @@
-const hobbies = ["Motociclismo", "Fotografia", "Esportes"];
+const hobbies = ["Viajar", "Praia", "Esportes"];
 export const Hobbies = () => {
     const [hobbyPreferido, ...outrosHobbies] = hobbies;
-    const novosHobbies = ["Festas", "Baladas"];
+    const novosHobbies = ["Skate", "Filmes"];
     const meusHobbies = [...outrosHobbies, ...novosHobbies];
     return (
         <>
